@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.clutchx.app",
+        "sha256_cert_fingerprints": ["61:DE:BC:60:D6:A0:DF:DD:1B:82:26:58:A9:54:3B:96:39:AC:8D:02:73:AB:88:5E:1B:B2:B9:3F:29:8B:73:13"]
+      }
+    }]
